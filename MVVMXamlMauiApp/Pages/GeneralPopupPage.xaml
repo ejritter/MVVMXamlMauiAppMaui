@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<pages:BasePopupPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:pages="clr-namespace:MVVMXamlMauiApp.Pages"
+             xmlns:viewmodels="clr-namespace:MVVMXamlMauiApp.ViewModels"
+             xmlns:models="clr-namespace:MVVMXamlMauiApp.Models"
+             xmlns:views="clr-namespace:MVVMXamlMauiApp.Views"
+             x:Class="MVVMXamlMauiApp.Pages.GeneralPopupPage"
+             x:DataType="viewmodels:GeneralPopupViewModel"
+             x:TypeArguments="viewmodels:GeneralPopupViewModel"
+             BackgroundColor="{AppThemeBinding Light={x:StaticResource White}, Dark={x:StaticResource Black}}"
+             >
+    <VerticalStackLayout>
+        <Label Text="{Binding Title}" />
+        <Label Text="{Binding Message}"/>
+        <Image Source="dotnet_bot.png"
+               WidthRequest="200"
+               HeightRequest="200"
+               />
+        <Button Text="Okay" Command="{Binding OkayClickedCommand}"  />
+        <Button Text="Cancel" Command="{Binding CancelClickedCommand}" />
+    </VerticalStackLayout>
+</pages:BasePopupPage>

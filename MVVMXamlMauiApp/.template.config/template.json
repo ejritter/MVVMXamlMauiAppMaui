@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "EJRitter Development",
+  "name": ".MAUI MVVM XAML App",
+  "identity": "EJRitterDevelopment.MVVMXamlMauiApp",
+  "shortName": "mvvmxamlmaui",
+  "classifications": [ "MAUI", "Mobile", "App", "Cross-Platform" ],
+  "tags": {
+    "language": "C#",
+    "type": "project",
+    "platform": "maui"
+  },
+  "sourceName": "MVVMXamlMauiApp",
+  "preferNameDirectory": true
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<pages:BasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                xmlns:pages="clr-namespace:MVVMXamlMauiApp.Pages"
+                xmlns:viewmodels="clr-namespace:MVVMXamlMauiApp.ViewModels"
+                xmlns:models="clr-namespace:MVVMXamlMauiApp.Models"
+                xmlns:views="clr-namespace:MVVMXamlMauiApp.Views"
+                x:Class="MVVMXamlMauiApp.Pages.MainPage"
+                x:TypeArguments="viewmodels:MainPageViewModel"
+                Loaded="PageLoaded"
+          >
+    <VerticalStackLayout>
+        <Label 
+            Text="Welcome to .NET MAUI!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</pages:BasePage>
