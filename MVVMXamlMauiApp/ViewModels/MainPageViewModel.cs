@@ -1,6 +1,6 @@
 ﻿namespace MVVMXamlMauiApp.ViewModels;
 
-public class MainPageViewModel(IPopupService popupService)  : BaseViewModel(popupService)
+public sealed partial class MainPageViewModel(IPopupService popupService)  : BaseViewModel(popupService)
 {
     public async Task GreetUser()
     {

@@ -1,6 +1,6 @@
 ﻿namespace MVVMXamlMauiApp.ViewModels;
 
-public partial class GeneralPopupViewModel(IPopupService popupService) : BasePopupViewModel(popupService)
+public sealed partial class GeneralPopupViewModel(IPopupService popupService) : BasePopupViewModel(popupService)
 {
 
 }
